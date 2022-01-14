@@ -1,8 +1,10 @@
 ## What's the difference to just using a static `package.xml` with wildcards (`*`)?
 
-- includes all metadata types (not just hardcoded ones)
-- includes standard objects like `Account`
-- includes metadata belonging to managed packages
+When using a static `package.xml` file, you'd need to
+
+- explicitly list all metadata types
+- explicitly list standard objects like `Account`
+- explicitly list metadata components belonging to managed packages
 
 ## Are there similar tools?
 
